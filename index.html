@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>多囊卵巢综合征探究</title>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+  mermaid.initialize({ startOnLoad: true });
+</script>
+<style>
+  body {
+    font-family: "Microsoft Yahei", sans-serif;
+    margin: 0;
+    background: linear-gradient(180deg, #fafafa 0%, #f0f0f0 100%);
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 0 20px 0;
+    min-height: 100vh;
+  }
+  h1 {
+    position: relative;
+    font-size: 1.1rem;
+    text-align: center;
+    margin: 0 0 40px 0;
+    padding: 10px 0;
+    color: #222;
+    z-index: 1;
+  }
+  h1::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 50%;
+    transform: translateX(-50%);
+    width: 180vw;
+    height: 100%;
+    background-color: #f3f4f6;
+    z-index: -1;
+  }
+  h1::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100vw;
+    height: 3px;
+    background-color: #0b5ed7;
+    border-radius: 1px;
+    z-index: 0;
+  }
+  .mermaid {
+    max-width: 960px;
+    width: 100%;
+    padding: 0 20px;
+  }
+  .mermaid svg {
+    font-size: 16px;
+  }
+</style>
+</head>
+<body>
+  <h1>多囊卵巢综合征探究</h1>
+  <div class="mermaid">
+flowchart TD
+  A[下丘脑 GnRH 脉冲分泌增强] --> B[垂体 LH 分泌↑]
+  B --> C[卵巢刺激增强]
+
+  D[胰岛素抵抗 / 高胰岛素血症] --> E[直接促进卵巢和肾上腺雄激素合成↑]
+  D --> F[抑制肝脏 SHBG 合成 → 游离睾酮↑]
+
+  G[肾上腺皮质] --> H[DHEA / DHEA-S 等弱雄激素分泌↑]
+
+  C & E & H --> I[卵巢内雄激素（如睾酮）分泌↑]
+  I --> J[卵泡发育受阻 / 无排卵]
+  J --> K[卵巢多囊样改变（PCO）]
+
+  F --> L[游离睾酮↑ → 高雄激素血症]
+  L --> M[多毛、痤疮、脱发等临床表现]
+  L --> N[抑制卵泡成熟与排卵]
+
+  D --> O[慢性低度炎症状态↑]
+  O --> P[进一步加重 IR 和高雄状态]
+
+  J & N & P --> Q[月经紊乱（稀发/闭经/功血）]
+  Q --> R[不孕风险↑]
+
+  I --> S[卵巢呈现多囊结构]
+  S --> T[超声下卵巢多囊样改变]
+
+  classDef sideNote fill:#fff0c2,stroke:#f0c040,stroke-width:1px;
+  %% 可以给某些节点加上 sideNote 类以突出备注信息
+  %% 例如：M:::sideNote
+</div>
+</body>
+</html>
